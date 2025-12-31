@@ -1,0 +1,25 @@
+.body {
+	margin: 20px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+.avatar {
+	width: 150px;
+}
+
+.card {
+	padding: 20px;
+	display: flex;
+	justify-content: space-around;
+	width: 400px;
+	margin: 40px auto;
+	background: #ddebf8;
+	color: #2b2839;
+	border-bottom: 8px solid #d8cefe;
+}
+
+.border {
+		align-content: center;
+		text-align: center;
+}
